@@ -26,7 +26,7 @@ I'm a high school sophomore interested in machine learning, software engineering
 
 ### 🎯 Interests
 
-Machine Learning · Computer Vision · Software Engineering · Robotics · Hardware · Game Development
+Machine Learning · Computer Vision · Software Engineering · Hardware · Game Development
 
 Outside of programming, I enjoy baseball, violin, chess, and FBLA.
 
