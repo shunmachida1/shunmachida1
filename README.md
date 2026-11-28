@@ -32,7 +32,7 @@ Outside of programming, I enjoy baseball, violin, chess, and FBLA.
 
 ### 📫 Connect With Me
 
-- 📧 [Email](mailto:shunmachida1@gmail.com)
+- 📧 [shunmachida1@gmail.com](mailto:shunmachida1@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/shun-machida/)
 - 💻 [GitHub](https://github.com/shunmachida1)
 
