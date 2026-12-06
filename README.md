@@ -24,7 +24,7 @@ I'm a high school sophomore interested in machine learning, software engineering
 - Git
 - GitHub
 
-### 🎯 Interests
+### Interests
 
 Machine Learning · Computer Vision · Software Engineering · Hardware · Game Development
 
