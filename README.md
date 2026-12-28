@@ -11,7 +11,7 @@ I'm a high school sophomore interested in machine learning, software engineering
 
 **Languages**
 - Python
-- Java
+- Java (Basic)
 
 **Libraries & Frameworks**
 - TensorFlow
