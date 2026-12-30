@@ -1,6 +1,6 @@
 # Hi, I'm Shun Machida 👋
 
-I'm a high school sophomore interested in machine learning, software engineering, and computer vision.
+I'm a high school sophomore interested in machine learning, software engineering, computer vision, and hardware. Always looking to learn new applications of technologies in biology, engineering, game dev, and robotics. 
 
 ### 🚀 Currently Working On
 
