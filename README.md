@@ -15,6 +15,7 @@ I'm a high school sophomore interested in machine learning, software engineering
 
 **Libraries & Frameworks**
 - TensorFlow
+- Pytorch
 - OpenCV
 - MediaPipe
 - NumPy
