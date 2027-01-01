@@ -4,8 +4,8 @@ I'm a high school sophomore interested in machine learning, software engineering
 
 ### 🚀 Currently Working On
 
-- **ISFE Research** — Investigating how audio feature extraction methods, including Wavelet Packet Decomposition and eGeMAPS, affect machine learning classification and cross-dataset generalization of ALS-related speech.
-- **FBLA Project** — Developing a tennis simulator inspired by *Retro Bowl*, using MediaPipe and LSTM-based motion recognition to translate real-world movements into gameplay.
+- **Independent Research** — Investigating how audio feature extraction methods, including Wavelet Packet Decomposition and eGeMAPS, affect machine learning classification and cross-dataset generalization of ALS-related speech.
+- **Tennis Sim IRL** — Developing a tennis simulator inspired by *Retro Bowl*, using MediaPipe and LSTM-based motion recognition to translate real-world movements into gameplay.
 
 ### 🛠️ Technologies & Tools
 
